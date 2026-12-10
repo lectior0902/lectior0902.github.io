@@ -1,0 +1,37 @@
+# 한국어판. /ko/ 에 배포된다. 글은 영어판과 같은 것을 쓰므로 여기서는 ko/ 페이지만 빌드한다.
+project:
+  output-dir: _site_ko
+  render:
+    - ko/*.qmd
+    # 첫 화면 최근 글 목록을 만들려면 글도 함께 읽어야 한다(배포 때는 ko/ 폴더만 가져다 쓴다)
+    - posts/**/*.qmd
+
+# "ko"라고 쓰면 같은 이름의 ko/ 폴더 경로로 잘못 읽혀서 ko-KR로 쓴다
+lang: ko-KR
+
+website:
+  description: "사회학 · 전산사회과학 · 데이터 분석 기록"
+  search: false
+  navbar:
+    left:
+      - href: ko/index.qmd
+        text: 소개
+      - href: /blog.html
+        text: 글
+      - href: ko/research.qmd
+        text: 연구
+      - href: ko/projects.qmd
+        text: 프로젝트
+      - href: https://lectior0902.github.io/study-log/
+        text: 공부 기록
+    right:
+      - href: /
+        text: English
+      - icon: github
+        href: https://github.com/lectior0902
+        aria-label: GitHub
+      - icon: rss
+        href: /blog.xml
+        aria-label: RSS
+  page-footer:
+    center: "© 2026 lectior0902 · [Quarto](https://quarto.org)로 만듦"

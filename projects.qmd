@@ -1,6 +1,6 @@
 ---
-title: "프로젝트"
+title: "Projects"
 toc: false
 ---
 
-분석 템플릿과 코드를 정리해 이곳에 올릴 예정입니다.
+Analysis templates and code will be shared here.

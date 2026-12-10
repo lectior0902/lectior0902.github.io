@@ -4,6 +4,20 @@ Quarto로 만든 개인 사이트. 주소: https://lectior0902.github.io
 
 예전 Jekyll 블로그는 `jekyll-backup` 브랜치에 그대로 있고, 글은 [study-log](https://github.com/lectior0902/study-log) 저장소로 옮겼다.
 
+## 구성: 영어판과 한국어판
+
+| | 영어판 (기본) | 한국어판 |
+|---|---|---|
+| 주소 | `/` | `/ko/` |
+| 페이지 파일 | `index.qmd`, `research.qmd`, `projects.qmd`, `blog.qmd` | `ko/index.qmd`, `ko/research.qmd`, `ko/projects.qmd` |
+| 메뉴 설정 | `_quarto-en.yml` | `_quarto-ko.yml` |
+| 미리보기 | `quarto preview` | `quarto preview --profile ko` |
+
+- 공통 설정(테마, 글꼴)은 `_quarto.yml`, 색은 `styles/light.scss`·`styles/dark.scss`.
+- 글(`posts/`)은 한 곳에서 쓰고 두 판이 같이 쓴다. 한국어판 메뉴의 "글"은 영어판 글 목록으로 간다.
+- 한쪽 페이지를 고치면 다른 쪽 같은 페이지도 맞춰 고칠 것.
+- 배포 때 GitHub Actions가 두 판을 각각 빌드해서 `_site/ko/`로 합친다.
+
 ## 새 글 쓰기
 
 1. `posts/` 아래에 `YYYY-MM-DD-짧은-영문-이름/` 폴더를 만들고 그 안에 `index.qmd`를 만든다.

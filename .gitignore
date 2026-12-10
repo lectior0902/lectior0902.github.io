@@ -3,3 +3,4 @@
 **/*.quarto_ipynb
 .Rhistory
 .DS_Store
+/_site_ko/

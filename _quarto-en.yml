@@ -1,0 +1,37 @@
+# 영어판(기본). 사이트 루트(/)에 배포된다. 글(posts/)은 여기서만 빌드한다.
+project:
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - projects.qmd
+    - blog.qmd
+    - posts/**/*.qmd
+
+lang: en
+
+website:
+  description: "Sociology · computational social science · data analysis notes"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: blog.qmd
+        text: Posts
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: https://lectior0902.github.io/study-log/
+        text: Study Log
+    right:
+      - href: /ko/
+        text: 한국어
+      - icon: github
+        href: https://github.com/lectior0902
+        aria-label: GitHub
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS
+  page-footer:
+    center: "© 2026 lectior0902 · Built with [Quarto](https://quarto.org)"

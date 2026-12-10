@@ -32,9 +32,9 @@ listing:
 
 :::
 
-## 최근 글
+## Recent Posts
 
 :::{#recent}
 :::
 
-[글 전체 보기 →](blog.qmd)
+[All posts →](blog.qmd)

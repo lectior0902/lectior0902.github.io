@@ -1,0 +1,40 @@
+---
+title: "lectior0902"
+subtitle: "사회학 · 전산사회과학"
+toc: false
+page-layout: full
+about:
+  id: hero
+  template: solana
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/lectior0902
+    - icon: rss
+      text: RSS
+      href: /blog.xml
+listing:
+  id: recent
+  contents: "../posts/**/index.qmd"
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  fields: [image, date, title, description]
+  image-height: 160px
+---
+
+:::{#hero}
+### 관심 분야
+
+- 온라인 담론과 커뮤니케이션
+- 전산사회과학 (텍스트 분석, LLM을 활용한 주석)
+- 불평등
+
+:::
+
+## 최근 글
+
+:::{#recent}
+:::
+
+[글 전체 보기 →](/blog.html)

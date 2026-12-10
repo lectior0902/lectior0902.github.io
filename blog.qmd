@@ -1,5 +1,5 @@
 ---
-title: "글"
+title: "Posts"
 listing:
   contents: posts
   sort: "date desc"

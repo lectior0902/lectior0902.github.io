@@ -1,38 +1,22 @@
+# 공통 설정. 언어별 메뉴와 빌드 범위는 _quarto-en.yml(영어, 기본) / _quarto-ko.yml(한국어)에 있다.
+# 영어판: quarto render            → _site/
+# 한국어판: quarto render --profile ko → _site_ko/ (배포 때 _site/ko/로 합친다)
 project:
   type: website
-  output-dir: _site
 
-lang: ko
-# 한국어 기본 날짜 형식("2026. 12. 10.")은 글 목록에서 번호 목록으로 잘못 읽혀 화면이 깨진다
+profile:
+  default: en
+  group:
+    - [en, ko]
+
+# 한국어 날짜 형식("2026. 12. 10.")은 글 목록에서 번호 목록으로 잘못 읽혀 화면이 깨지므로 고정
 date-format: "YYYY-MM-DD"
 
 website:
   title: "lectior0902"
   site-url: "https://lectior0902.github.io"
-  description: "사회학 · 전산사회과학 · 데이터 분석 기록"
   favicon: favicon.svg
   page-navigation: true
-  navbar:
-    left:
-      - href: index.qmd
-        text: 소개
-      - href: blog.qmd
-        text: 글
-      - href: research.qmd
-        text: 연구
-      - href: projects.qmd
-        text: 프로젝트
-      - href: https://lectior0902.github.io/study-log/
-        text: 공부 기록
-    right:
-      - icon: github
-        href: https://github.com/lectior0902
-        aria-label: GitHub
-      - icon: rss
-        href: blog.xml
-        aria-label: RSS
-  page-footer:
-    center: "© 2026 lectior0902 · [Quarto](https://quarto.org)로 만듦"
 
 format:
   html:
