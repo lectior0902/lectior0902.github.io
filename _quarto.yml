@@ -3,6 +3,8 @@
 # 한국어판: quarto render --profile ko → _site_ko/ (배포 때 _site/ko/로 합친다)
 project:
   type: website
+  resources:
+    - images/**
 
 profile:
   default: en
