@@ -1,0 +1,17 @@
+---
+title: "사이트를 Quarto로 옮겼습니다"
+date: 2026-12-10
+categories: [공지]
+description: "Jekyll 블로그를 Quarto 웹사이트로 바꾸고, 예전 공부 기록은 따로 옮겼습니다."
+---
+
+이 사이트를 Jekyll(Minimal Mistakes)에서 [Quarto](https://quarto.org)로 옮겼습니다.
+
+- 2026년 1~3월에 쓴 공부 노트 29편은 [공부 기록](https://lectior0902.github.io/study-log/)으로 옮겼습니다.
+- 앞으로 이곳에는 분석 방법과 코드, 연구하며 배운 것을 정리합니다.
+
+Quarto를 쓰면 R, Python 코드와 그 실행 결과를 글 안에 바로 넣을 수 있습니다.
+
+```python
+print("안녕하세요")
+```

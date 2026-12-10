@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: ko
+# 한국어 기본 날짜 형식("2026. 12. 10.")은 글 목록에서 번호 목록으로 잘못 읽혀 화면이 깨진다
+date-format: "YYYY-MM-DD"
+
+website:
+  title: "lectior0902"
+  site-url: "https://lectior0902.github.io"
+  description: "사회학 · 전산사회과학 · 데이터 분석 기록"
+  favicon: favicon.svg
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: 소개
+      - href: blog.qmd
+        text: 글
+      - href: research.qmd
+        text: 연구
+      - href: https://lectior0902.github.io/study-log/
+        text: 공부 기록 (2026.1~3)
+    right:
+      - icon: github
+        href: https://github.com/lectior0902
+        aria-label: GitHub
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS
+  page-footer:
+    center: "© 2026 lectior0902 · [Quarto](https://quarto.org)로 만듦"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/custom.scss]
+      dark: [darkly, styles/custom.scss]
+    toc: true
+    code-copy: true
+    code-overflow: wrap
+    highlight-style: github
+    mainfont: "Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+
+execute:
+  freeze: auto
