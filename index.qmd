@@ -1,6 +1,5 @@
 ---
 title: "lectior0902"
-subtitle: "사회학 대학원생 · 데이터로 사회를 읽는 연습"
 toc: false
 about:
   template: jolla
@@ -10,18 +9,8 @@ about:
       href: https://github.com/lectior0902
 ---
 
-사회학을 공부하는 대학원생입니다. 온라인에서 오가는 말과 그 말에 담긴 불평등을 데이터로 들여다봅니다.
-
-이 사이트에는 분석하면서 배운 것, 다시 쓰려고 정리해 둔 코드, 연구하며 떠오른 생각을 올립니다.
-
 ### 관심 분야 {.interests}
 
 - 온라인 담론과 커뮤니케이션
 - 전산사회과학 (텍스트 분석, LLM을 활용한 주석)
 - 불평등
-
-### 둘러보기
-
-- [글](blog.qmd): 분석 방법, 코드, 도구 정리
-- [연구](research.qmd): 관심 주제와 진행 중인 작업
-- [공부 기록 (2026.1~3)](https://lectior0902.github.io/study-log/): 파이썬, 시각화, SQL, QGIS, 딥러닝 공부 노트
