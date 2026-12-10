@@ -20,3 +20,7 @@ body { word-break: keep-all; }
 #hero .subtitle { font-size: .9rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #7a4b2a; }
 .quarto-grid-item { border: none; box-shadow: 0 1px 6px rgba(0,0,0,.08); border-radius: 10px; overflow: hidden; }
 .quarto-grid-item .card-title { font-family: "Noto Serif KR", serif; }
+
+/* 첫 화면 관심 분야: 가운데 정렬일 때 점만 따로 떠 보여서 점 없이 줄로 표시 */
+#hero ul { list-style: none; padding-left: 0; margin-bottom: 0; }
+#hero li { margin-bottom: .2rem; }
