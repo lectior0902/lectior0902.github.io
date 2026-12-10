@@ -20,8 +20,10 @@ website:
         text: 글
       - href: research.qmd
         text: 연구
+      - href: projects.qmd
+        text: 프로젝트
       - href: https://lectior0902.github.io/study-log/
-        text: 공부 기록 (2026.1~3)
+        text: 공부 기록
     right:
       - icon: github
         href: https://github.com/lectior0902
@@ -35,13 +37,11 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, styles/custom.scss]
-      dark: [darkly, styles/custom.scss]
+      light: [cosmo, styles/site.scss]
+      dark: [darkly, styles/site.scss]
     toc: true
     code-copy: true
-    code-overflow: wrap
     highlight-style: github
-    mainfont: "Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
 
 execute:
   freeze: auto
