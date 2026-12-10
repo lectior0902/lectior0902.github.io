@@ -37,8 +37,8 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, styles/site.scss]
-      dark: [darkly, styles/site.scss]
+      light: [cosmo, styles/site.scss, styles/light.scss]
+      dark: [darkly, styles/site.scss, styles/dark.scss]
     toc: true
     code-copy: true
     highlight-style: github
